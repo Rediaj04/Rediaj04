@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=210&section=header&text=Jaider&fontSize=76&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20Clean%20code%20%26%20real%20projects&descAlignY=58&descSize=18" width="100%" alt="Jaider — Full-Stack Developer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=210&section=header&text=Jaider&fontSize=76&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20Clean%20code%2C%20real%20projects&descAlignY=58&descSize=18" width="100%" alt="Jaider — Full-Stack Developer" />
 </div>
 
 <p align="center">
@@ -96,12 +96,12 @@ I'm a **Full-Stack Developer** who enjoys turning ideas into complete, working p
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Rediaj04&show_icons=true&count_private=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=7F5AF0&icon_color=2CB67D&text_color=C9D1D9" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rediaj04&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=7F5AF0&text_color=C9D1D9" alt="Top languages" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rediaj04&theme=github_dark" alt="GitHub profile summary" />
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=Rediaj04&theme=tokyonight&hide_border=true&background=0D1117&ring=7F5AF0&fire=2CB67D&currStreakLabel=2CB67D&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rediaj04&theme=github_dark" alt="Top languages by repository" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Rediaj04&theme=github_dark" alt="Top languages by commit" />
 </p>
 
 ---
