@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/Rediaj04">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=7F5AF0&center=true&vCenter=true&width=720&lines=Hi%2C+I%27m+Jaider+%F0%9F%91%8B;I+build+web+apps%2C+desktop+tools+and+Fabric+mods;Java+%C2%B7+C%23+%C2%B7+TypeScript+%C2%B7+Python;Always+learning%2C+always+shipping" alt="Typing animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=7F5AF0&center=true&vCenter=true&width=720&lines=Hi%2C+I%27m+Jaider+%F0%9F%91%8B;I+build+web+apps%2C+desktop+tools+and+Minecraft+mods;Java+%C2%B7+C%23+%C2%B7+TypeScript+%C2%B7+Python;Always+learning%2C+always+shipping" alt="Typing animation" />
   </a>
 </p>
 
@@ -22,7 +22,7 @@ I'm a **Full-Stack Developer** who likes to build complete products — web plat
   <tr>
     <td width="50%" valign="top">
       <b>🎮 Java & Minecraft</b><br><br>
-      Client-side <b>Fabric</b> mods for <b>1.20.1</b> and <b>1.21.11</b>: HUDs, QoL and combat utilities. Mostly private work, built with Java and Gradle.
+      <b>Minecraft</b> mods and utilities in <b>Java</b>, plus other side projects. Mostly private work, focused on clean and configurable code.
     </td>
     <td width="50%" valign="top">
       <b>🌐 Full-stack web</b><br><br>
@@ -41,20 +41,7 @@ I'm a **Full-Stack Developer** who likes to build complete products — web plat
   </tr>
 </table>
 
-🌱 **Currently learning:** Angular, Twig and WebRTC. &nbsp;·&nbsp; 🚀 **Currently building:** Nudge, Inditex Stock Alarm and a new Fabric mod for 1.21.11.
-
----
-
-## 🎮 Java & Minecraft
-
-I build **client-side Fabric mods** in Java for Minecraft **1.20.1** and **1.21.11** — HUD overlays, totem management, quality-of-life features and combat utilities. Most of these projects live in **private repositories**, where I practice Gradle builds, game UI design and clean, configurable code.
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
-  <img src="https://img.shields.io/badge/Fabric-Loader-8B8B8B?style=for-the-badge" alt="Fabric Loader" />
-  <img src="https://img.shields.io/badge/Minecraft-1.20.1%20%E2%80%93%201.21.11-3C8527?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.20.1 to 1.21.11" />
-  <img src="https://img.shields.io/badge/Gradle-Build-02303A?style=for-the-badge&logo=gradle&logoColor=white" alt="Gradle" />
-</p>
+🚀 **Currently developing:** Minecraft projects and other ideas — always building something new.
 
 ---
 
@@ -103,10 +90,10 @@ A big part of what I build is not public. These are the areas I work on privatel
 
 | Area | Highlights |
 | :-- | :-- |
-| 🎮 Java / Minecraft | Client-side Fabric mods: HUD overlays, totem management, quality-of-life and PvP utilities. |
-| 🤖 Discord | Ticket and support bots with panels, transcripts, moderation and staff commands. |
-| 🌐 Web | Corporate website redesign prototype with seasonal theming. |
-| 🛠️ Automation | Flight-price watcher and web scrapers with scheduled alerts. |
+| 🎮 Java / Minecraft | Minecraft mods and utilities in Java, plus other personal projects. |
+| 🤖 Discord | Support, ticket and moderation bots for communities. |
+| 🌐 Web | Web prototypes, redesigns and interactive pages. |
+| 🛠️ Automation | Scripts, scrapers and watchers for everyday tasks. |
 
 <p align="center"><i>Private repositories are available to discuss on request.</i></p>
 
