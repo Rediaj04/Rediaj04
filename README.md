@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=210&section=header&text=Jaider&fontSize=76&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20Clean%20code%2C%20real%20projects&descAlignY=58&descSize=18" width="100%" alt="Jaider — Full-Stack Developer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=210&section=header&text=Jaider&fontSize=76&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20Web%2C%20desktop%20and%20Minecraft%20mods&descAlignY=58&descSize=18" width="100%" alt="Jaider — Full-Stack Developer" />
 </div>
 
 <p align="center">
   <a href="https://github.com/Rediaj04">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=7F5AF0&center=true&vCenter=true&width=680&lines=Hi%2C+I%27m+Jaider+%F0%9F%91%8B;I+build+useful+things+with+code;Desktop+apps+%C2%B7+Web+apps+%C2%B7+APIs+%C2%B7+Bots;Always+learning%2C+always+shipping" alt="Typing animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=7F5AF0&center=true&vCenter=true&width=720&lines=Hi%2C+I%27m+Jaider+%F0%9F%91%8B;I+build+web+apps%2C+desktop+tools+and+Fabric+mods;Java+%C2%B7+C%23+%C2%B7+TypeScript+%C2%B7+Python;Always+learning%2C+always+shipping" alt="Typing animation" />
   </a>
 </p>
 
@@ -16,37 +16,52 @@
 
 ## 👨‍💻 About me
 
-I'm a **Full-Stack Developer** who enjoys turning ideas into complete, working products — from a portable Windows utility to a full web platform. I care about **clean code**, **good design** and shipping things people actually use.
+I'm a **Full-Stack Developer** who likes to build complete products — web platforms, Windows desktop tools, Discord bots and client-side Minecraft mods. I care about **clean code**, **good design** and shipping things people actually use.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b>🚀 Currently building</b><br><br>
-      <a href="https://github.com/Rediaj04/Nudge">Nudge</a>, <a href="https://github.com/Rediaj04/Inditex-Stock-Alarm">Inditex Stock Alarm</a> and <a href="https://github.com/Rediaj04/mini-war-planner">Mini War Planner</a> — plus small experiments in between.
+      <b>🎮 Java & Minecraft</b><br><br>
+      Client-side <b>Fabric</b> mods for <b>1.20.1</b> and <b>1.21.11</b>: HUDs, QoL and combat utilities. Mostly private work, built with Java and Gradle.
     </td>
     <td width="50%" valign="top">
-      <b>🌱 Currently learning</b><br><br>
-      Going deeper into <b>Angular</b>, <b>Twig</b> and <b>WebRTC</b>, while strengthening my full-stack foundations.
+      <b>🌐 Full-stack web</b><br><br>
+      Angular, Vue, PHP/Twig, Spring Boot and REST APIs. From front-end interactions to the database behind them.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b>🧰 What I build</b><br><br>
-      Web apps, desktop tools, REST APIs, scrapers and Discord / Roblox utilities.
+      <b>🖥️ Desktop & automation</b><br><br>
+      C#/.NET WinForms, JavaFX, Python scrapers and watchers — tools that solve a real, everyday problem.
     </td>
     <td width="50%" valign="top">
-      <b>🎯 My goal</b><br><br>
-      To build scalable products with clean code, solid UX and a bit of personality.
+      <b>🤖 Bots & communities</b><br><br>
+      Discord support and moderation bots, Roblox tools and small interactive web experiences.
     </td>
   </tr>
 </table>
+
+🌱 **Currently learning:** Angular, Twig and WebRTC. &nbsp;·&nbsp; 🚀 **Currently building:** Nudge, Inditex Stock Alarm and a new Fabric mod for 1.21.11.
+
+---
+
+## 🎮 Java & Minecraft
+
+I build **client-side Fabric mods** in Java for Minecraft **1.20.1** and **1.21.11** — HUD overlays, totem management, quality-of-life features and combat utilities. Most of these projects live in **private repositories**, where I practice Gradle builds, game UI design and clean, configurable code.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
+  <img src="https://img.shields.io/badge/Fabric-Loader-8B8B8B?style=for-the-badge" alt="Fabric Loader" />
+  <img src="https://img.shields.io/badge/Minecraft-1.20.1%20%E2%80%93%201.21.11-3C8527?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.20.1 to 1.21.11" />
+  <img src="https://img.shields.io/badge/Gradle-Build-02303A?style=for-the-badge&logo=gradle&logoColor=white" alt="Gradle" />
+</p>
 
 ---
 
 ## 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,vue,react,nodejs,php,java,python,cs,dotnet,mysql,postgres,mongodb,git,github,vscode,figma&perline=10" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,vue,react,nodejs,php,java,python,cs,dotnet,gradle,spring,idea,ionic,mysql,postgres,mongodb,git,github,vscode,figma&perline=12" alt="Tech stack icons" />
 </p>
 
 <p align="center">
@@ -80,16 +95,20 @@ I'm a **Full-Stack Developer** who enjoys turning ideas into complete, working p
   </a>
 </p>
 
-### 🧩 More things I've built
+---
 
-| Project | What it does | Stack |
-| :-- | :-- | :-- |
-| [NightOut](https://github.com/Rediaj04/NightOut) | Mobile-web app to discover clubs, live events and reservations near you. | Vue · Ionic |
-| [FoodFX](https://github.com/Rediaj04/FoodFX) | Restaurant management desktop app: orders, inventory, invoicing and reports. | Java · JavaFX · Maven |
-| [CineMap](https://github.com/Rediaj04/CineMap) | Interactive world map of real filming locations, powered by public APIs. | TypeScript |
-| [SpinMasterpro](https://github.com/Rediaj04/SpinMasterpro) | Modern raffle roulette with TikTok comments, animations and sound. | TypeScript |
-| [TheEndUtils](https://github.com/Rediaj04/TheEndUtils) | Discord bot for the TheEnd clan: tickets, testers and custom commands. | JavaScript |
-| [book-scraping-management](https://github.com/Rediaj04/book-scraping-management) | Book scraping and export pipeline to CSV or databases. | Python · Selenium |
+## 🔒 Work in private repositories
+
+A big part of what I build is not public. These are the areas I work on privately:
+
+| Area | Highlights |
+| :-- | :-- |
+| 🎮 Java / Minecraft | Client-side Fabric mods: HUD overlays, totem management, quality-of-life and PvP utilities. |
+| 🤖 Discord | Ticket and support bots with panels, transcripts, moderation and staff commands. |
+| 🌐 Web | Corporate website redesign prototype with seasonal theming. |
+| 🛠️ Automation | Flight-price watcher and web scrapers with scheduled alerts. |
+
+<p align="center"><i>Private repositories are available to discuss on request.</i></p>
 
 ---
 
